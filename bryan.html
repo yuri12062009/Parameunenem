@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width"
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link rel="stylesheet" href="bryan.css">
+  <title>oi amorzinho!</title>
+</head>
+<body>
+  <div id="conteudo">
+    <section id="bom">
+    <div>
+  <h1>
+    Oi gatinho
+  </h1>
+    </div>
+    <div>
+  <h2>
+    erriesi erriesi
+  </h2>
+    </div>
+    <div>
+  <img src="Euhipe.jpg" id="ima" width="200">
+  <br>
+  <p>
+    Venho por meio deste, te perguntar duas coisas muito importantes.
+  </p>
+    </div>
+    </section>
+    <br>
+     <fieldset>
+    <div id="ha">
+  <h3>
+    Você me ama?
+  </h3>
+  <br>
+  <input type="radio" id="um">
+  <label for="um" class="um" class="bod">Sim</label>
+  
+  <input type="radio" id="dois">
+  <label for="dois">Óbvio</label>
+  
+  <input type="radio" id="três">
+  <label for="três" class="um">Positivo</label>
+  
+  <input type="radio" id="quatro">
+  <label for="quatro" class="border">clarinho que sim</label>
+    </div>
+     </fieldset>
+    <br>
+     <fieldset>
+    <div id="he">
+  <h3>
+    Quanto você me ama?
+  </h3>
+  <input type="radio" id="a">
+  <label for="a" class="um" class="bod">Muito</label>
+  
+  <input type="radio" id="b">
+  <label for="b">Pra caralho</label>
+  
+  <input type="radio" id="c">
+  <label for="c" class="um">∞</label>
+  
+  <input type="radio" id="d">
+  <label for="d" class="border">Demais</label>
+    </div>
+     </fieldset>
+    <br>
+    <div id=botao>
+    <button id="mudardiv" onclick="mudar()">
+      Enviar respostas
+    </button>
+    </div>
+  </div>
+</body>
+<script>
+function mudar() {
+  // 1. Selecione a div pelo ID
+  let minhaDiv = document.getElementById("conteudo");
+
+  // 2. Substitua o conteúdo da div
+  minhaDiv.innerHTML = "<div id=ju><h2>Resposta enviada com sucesso!</h2><img src='gatinho.jpg' width='200'><p>Agora me beija.</p></ju><style>display: flex;justify-content: center; align-items: center;</style>";
+}
+</script>
+</html>

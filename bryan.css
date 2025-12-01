@@ -1,0 +1,277 @@
+#ha{
+  display: flex;
+  flex-direction: column;
+}
+#he{
+  display: flex;
+  flex-direction: column;
+}
+fieldset{
+  border-radius: 20px;
+  background-color: lightblue;
+}
+h3{
+  text-align: center;
+  font-size: 30px;
+  font-family: times new roman;
+  background-color: aliceblue;
+  color: darkslategray;
+  border-radius: 10px;
+}
+h1{
+  position: fixed;
+  background-color: lightblue;
+  font-family: times new roman;
+  text-align: center;
+  margin: 0px 30px 10px 100px;
+  padding: 10px 10px 0px 10px;
+  border-radius: 20px;
+}
+#bom{
+  text-align: center;
+}
+#ima{
+  border-radius: 20px;
+}
+p{
+  font-family: times new roman;
+  font-size: 20px;
+}
+h2{
+  padding-top: 50px;
+  font-family: times new roman;
+}
+label{
+  font-size: 20px;
+  background-color: aliceblue;
+  font-family: times new roman;
+  padding: 0px 0px 0px 20px;
+}
+.um{
+  background-color: lightcyan;
+}
+input[type="radio"] {
+  /* Oculta a bolinha padrão */
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 0;
+  height: 0;
+  position: absolute;
+  opacity: 0;
+}
+label[for="um"]::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid #ccc; /* Cor da borda */
+  border-radius: 50%;
+  background-color: white; /* Cor do interior (se não estiver selecionado) */
+}
+input[type="radio"]:checked + label[for="um"]::before {
+  background-color: slategray;
+  border-color: steelblue;
+}
+input[type="radio"] {
+  /* Oculta a bolinha padrão */
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  /* Outras propriedades para remover o estilo padrão */
+  width: 0;
+  height: 0;
+  position: absolute;
+  opacity: 0;
+}
+label[for="dois"]::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid #ccc; /* Cor da borda */
+  border-radius: 50%;
+  background-color: white; /* Cor do interior (se não estiver selecionado) */
+}
+/* Estilo quando o input está checado */
+input[type="radio"]:checked + label[for="dois"]::before {
+  background-color: slategray; /* Nova cor do interior */
+  border-color:steelblue;/* Nova cor da borda */
+}
+input[type="radio"] {
+  /* Oculta a bolinha padrão */
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  /* Outras propriedades para remover o estilo padrão */
+  width: 0;
+  height: 0;
+  position: absolute;
+  opacity: 0;
+}
+label[for="três"]::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid #ccc; /* Cor da borda */
+  border-radius: 50%;
+  background-color: white; /* Cor do interior (se não estiver selecionado) */
+}
+/* Estilo quando o input está checado */
+input[type="radio"]:checked + label[for="três"]::before {
+  background-color:slategray; /* Nova cor do interior */
+  border-color:steelblue;/* Nova cor da borda */
+}
+input[type="radio"] {
+  /* Oculta a bolinha padrão */
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  /* Outras propriedades para remover o estilo padrão */
+  width: 0;
+  height: 0;
+  position: absolute;
+  opacity: 0;
+}
+label[for="quatro"]::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid #ccc; /* Cor da borda */
+  border-radius: 50%;
+  background-color: white; /* Cor do interior (se não estiver selecionado) */
+}
+/* Estilo quando o input está checado */
+input[type="radio"]:checked + label[for="quatro"]::before {
+  background-color:slategray;/* Nova cor do interior */
+  border-color:steelblue;/* Nova cor da borda */
+}
+input[type="radio"] {
+  /* Oculta a bolinha padrão */
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  /* Outras propriedades para remover o estilo padrão */
+  width: 0;
+  height: 0;
+  position: absolute;
+  opacity: 0;
+}
+label[for="a"]::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid #ccc; /* Cor da borda */
+  border-radius: 50%;
+  background-color: white; /* Cor do interior (se não estiver selecionado) */
+}
+/* Estilo quando o input está checado */
+input[type="radio"]:checked + label[for="a"]::before {
+  background-color: slategray; /* Nova cor do interior */
+  border-color: steelblue; /* Nova cor da borda */
+}
+input[type="radio"] {
+  /* Oculta a bolinha padrão */
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  /* Outras propriedades para remover o estilo padrão */
+  width: 0;
+  height: 0;
+  position: absolute;
+  opacity: 0;
+}
+label[for="b"]::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid #ccc; /* Cor da borda */
+  border-radius: 50%;
+  background-color: white; /* Cor do interior (se não estiver selecionado) */
+}
+/* Estilo quando o input está checado */
+input[type="radio"]:checked + label[for="b"]::before {
+  background-color: slategray; /* Nova cor do interior */
+  border-color:steelblue;/* Nova cor da borda */
+}
+input[type="radio"] {
+  /* Oculta a bolinha padrão */
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  /* Outras propriedades para remover o estilo padrão */
+  width: 0;
+  height: 0;
+  position: absolute;
+  opacity: 0;
+}
+label[for="c"]::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid #ccc; /* Cor da borda */
+  border-radius: 50%;
+  background-color: white; /* Cor do interior (se não estiver selecionado) */
+}
+/* Estilo quando o input está checado */
+input[type="radio"]:checked + label[for="c"]::before {
+  background-color:slategray; /* Nova cor do interior */
+  border-color:steelblue;/* Nova cor da borda */
+}
+input[type="radio"] {
+  /* Oculta a bolinha padrão */
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  /* Outras propriedades para remover o estilo padrão */
+  width: 0;
+  height: 0;
+  position: absolute;
+  opacity: 0;
+}
+label[for="d"]::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid #ccc; /* Cor da borda */
+  border-radius: 50%;
+  background-color: white; /* Cor do interior (se não estiver selecionado) */
+}
+/* Estilo quando o input está checado */
+input[type="radio"]:checked + label[for="d"]::before {
+  background-color:slategray;/* Nova cor do interior */
+  border-color:steelblue;/* Nova cor da borda */
+}
+.border{
+  border-radius: 0px 0px 10px 10px;
+}
+body{
+  background-color: lightcyan;
+}
+#mudardiv{
+  width: 150px;
+  height: 50px;
+  font-size: 20px;
+  font-family: times new roman;
+  border: none;
+  border-radius: 20px;
+  background-color: darkcyan;
+  color: aliceblue;
+}
+#botao{
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+}
+
+
+
+
+
+
